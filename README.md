@@ -65,4 +65,4 @@ Each unit contains an `outputs` folder with screenshots of SQL execution results
 
 This project demonstrates practical implementation of database design, SQL operations, relational algebra, normalization, stored procedures, functions, and triggers using PostgreSQL.
 
-jbfsidhbgzjg
+jbfsidhb
