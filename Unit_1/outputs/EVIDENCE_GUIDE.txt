@@ -1,0 +1,13 @@
+DBMS PRACTICAL OUTPUT EVIDENCE GUIDE
+Name: B Yakshita
+ERP Number: RU-25-10371
+
+IMPORTANT: This is a capture guide, not an execution screenshot.
+
+Q1.1
+Capture: the department result (3 rows), student_basic_view (3 rows), and course_roster_view (4 rows). Also show the SQL section containing CREATE VIEW, ALTER TABLE and CREATE INDEX.
+Suggested screenshot filename: Q1_1_execution.png
+
+Q1.2
+Capture: patient list (2 rows), appointment/patient/doctor join (2 rows), and bill report (2 rows).
+Suggested screenshot filename: Q1_2_execution.png

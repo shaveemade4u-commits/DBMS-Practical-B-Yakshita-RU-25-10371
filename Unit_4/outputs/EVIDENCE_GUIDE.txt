@@ -1,0 +1,13 @@
+DBMS PRACTICAL OUTPUT EVIDENCE GUIDE
+Name: B Yakshita
+ERP Number: RU-25-10371
+
+IMPORTANT: This is a capture guide, not an execution screenshot.
+
+Q4.1
+Capture: university_record sample rows and the duplicate-key verification query (zero rows). The SQL comments show closure calculations, candidate key, partial and transitive dependencies.
+Suggested screenshot filename: Q4_1_execution.png
+
+Q4.2
+Capture: the four normalized table result grids and the final join that reconstructs the original order-line information.
+Suggested screenshot filename: Q4_2_execution.png

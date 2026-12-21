@@ -1,0 +1,13 @@
+DBMS PRACTICAL OUTPUT EVIDENCE GUIDE
+Name: B Yakshita
+ERP Number: RU-25-10371
+
+IMPORTANT: This is a capture guide, not an execution screenshot.
+
+Q2.2
+Capture: student, subject, exam and student_response result grids. For constraint evidence, run one commented invalid INSERT separately and capture the PostgreSQL error message.
+Suggested screenshot filenames: Q2_2_execution.png, Q2_2_constraint_error.png
+
+Q2.3
+Capture: the result grids for department selection, DBMS enrolments, courses with no enrolments, and the final student-course intermediate result.
+Suggested screenshot filenames: Q2_3_execution_1.png, Q2_3_execution_2.png

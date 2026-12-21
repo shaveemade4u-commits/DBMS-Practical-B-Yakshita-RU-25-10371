@@ -1,0 +1,13 @@
+DBMS PRACTICAL OUTPUT EVIDENCE GUIDE
+Name: B Yakshita
+ERP Number: RU-25-10371
+
+IMPORTANT: This is a capture guide, not an execution screenshot.
+
+Q3.1
+Capture: department (3), student (8), faculty (4), course (6), and enrollment (11 rows after the safe DELETE). Run one commented invalid INSERT separately and capture the constraint error.
+Suggested screenshot filenames: Q3_1_execution.png, Q3_1_constraint_error.png
+
+Q3.2
+Capture: customer-wise totals, products never ordered (Water Bottle is ordered in this sample; the query may return zero rows), highest-value order, monthly revenue, category sales, and above-average customers.
+Suggested screenshot filenames: Q3_2_execution_1.png, Q3_2_execution_2.png

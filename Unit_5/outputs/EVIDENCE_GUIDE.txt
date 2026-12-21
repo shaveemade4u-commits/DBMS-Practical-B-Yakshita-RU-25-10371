@@ -1,0 +1,13 @@
+DBMS PRACTICAL OUTPUT EVIDENCE GUIDE
+Name: B Yakshita
+ERP Number: RU-25-10371
+
+IMPORTANT: This is a capture guide, not an execution screenshot.
+
+Q5.1
+Capture: calculate_net_salary result, successful CALL, and salary_transaction rows. Optionally run the commented invalid function call separately and capture the exception.
+Suggested screenshot filename: Q5_1_execution.png
+
+Q5.2
+Capture: product rows after update/delete, product_audit rows, and the role-grant listing. Role-denial testing may require a separate session and suitable database permissions.
+Suggested screenshot filename: Q5_2_execution.png
